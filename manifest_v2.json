@@ -5,15 +5,12 @@
     "name": "腕上电子书",
     "description": "把手环变成腕上电子书阅读器。手机一键推送 TXT，整本落入手环本地，抬手就能读——不用掏手机，也不会被消息打断。\n\n**核心功能**\n· TXT 一键推送：蓝牙直推，无需联网、无需电脑\n· 整本离线：书存在手环里，地铁、飞行模式都能读\n· 完整阅读器：书架、目录跳转、进度记忆、书签\n· 护眼排版：深色底低亮白字，夜里看不刺眼",
     "preview": [
-      "media/01-书架空态.png",
-      "media/02-主菜单.png",
-      "media/03-护眼主题.png",
-      "media/04-阅读设置.png",
-      "media/05-自动翻页.png",
-      "media/06-接收完成.png"
+      "media/预览图1-手机推书-1200x800.jpg",
+      "media/预览图2-抬手就能调-1200x800.jpg",
+      "media/预览图3-离线看书-1200x800.jpg"
     ],
     "icon": "media/图标-192x192.png",
-    "cover": "media/封面-1200x800-拼贴版.png",
+    "cover": "media/封面B3-原色-1800x1200.png",
     "author": [
       {
         "name": "图巴三",
@@ -31,12 +28,32 @@
   "downloads": {
     "xmb11": {
       "version": "4.1.3",
-      "file_name": "downloads/com.tubasan.reader.release.4.1.3.rpk",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3.rpk",
       "versionCode": 40103
     },
     "xmb11nfc": {
       "version": "4.1.3",
-      "file_name": "downloads/com.tubasan.reader.release.4.1.3.rpk",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3.rpk",
+      "versionCode": 40103
+    },
+    "xmb10": {
+      "version": "4.1.3",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3.rpk",
+      "versionCode": 40103
+    },
+    "xmb9": {
+      "version": "4.1.3",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3.rpk",
+      "versionCode": 40103
+    },
+    "xmb9p": {
+      "version": "4.1.3",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3-xmb9p.rpk",
+      "versionCode": 40103
+    },
+    "xmb10p": {
+      "version": "4.1.3",
+      "file_name": "downloads/com.tubasan.reader.debug.4.1.3-xmb9p.rpk",
       "versionCode": 40103
     }
   },
